@@ -1,0 +1,9 @@
+{
+  "name": "test-skills",
+  "version": "1.0.0",
+  "description": "A collection of agent skills for vercel-labs/skills",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
